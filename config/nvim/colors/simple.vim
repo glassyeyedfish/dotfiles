@@ -48,7 +48,7 @@ hi PreCondit       ctermfg=10                cterm=bold
 hi PreProc         ctermfg=10 
 hi Question        ctermfg=14
 hi Repeat          ctermfg=13                cterm=bold
-hi Search          ctermfg=0   ctermbg=15    cterm=NONE
+hi Search          ctermfg=0   ctermbg=15    cterm=none
 
 hi SignColumn      ctermfg=10  ctermbg=0
 hi SpecialChar     ctermfg=13                cterm=bold
@@ -64,7 +64,7 @@ hi Title           ctermfg=15
 hi Todo            ctermfg=15  ctermbg=0     cterm=bold
 
 hi TabLineFill 	   ctermfg=0   ctermbg=0     cterm=none
-hi TabLine 		     ctermfg=15  ctermbg=0     cterm=none
+hi TabLine 		   ctermfg=15  ctermbg=0     cterm=none
 hi TabLineSel 	   ctermfg=0   ctermbg=15    cterm=none
 
 hi Typedef         ctermfg=14
@@ -73,7 +73,7 @@ hi Underlined                       		 cterm=underline
 
 hi VertSplit       ctermfg=15  ctermbg=0     cterm=bold
 hi VisualNOS                   ctermbg=0
-hi Visual          ctermfg=0   ctermbg=15    cterm=none
+hi Visual                      ctermbg=0     cterm=reverse
 hi WarningMsg      ctermfg=15  ctermbg=0     cterm=bold
 hi WildMenu        ctermfg=14  ctermbg=10
 
@@ -84,3 +84,4 @@ hi LineNr          ctermfg=15  ctermbg=0
 hi NonText         ctermfg=9
 
 hi SpecialKey      ctermfg=7
+

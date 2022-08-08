@@ -1,0 +1,8 @@
+require("user.colorscheme")
+require("user.cmp")
+require("user.keymaps")
+require("user.options")
+require("user.plugins")
+require("user.lualine")
+require("user.lsp")
+require("user.telescope")

@@ -1,9 +1,11 @@
 
-if [[ -d "$HOME/.config" ]]
-then
+#if [[ -d "$HOME/.config" ]]
+#then
     mkdir $HOME/.config
-fi
+#fi
 
 cp ./bashrc $HOME/.bashrc
-cp -r ./config/nvim $HOME/.config/nvim
 cp ./tmux.conf $HOME/.tmux.conf
+
+cp -r ./config/nvim $HOME/.config/nvim
+cp -r ./config/kitty $HOME/.config/kitty
