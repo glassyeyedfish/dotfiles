@@ -66,8 +66,6 @@ Plug 'junegunn/fzf.vim'
 
 Plug 'tpope/vim-commentary'
 
-Plug 'neoclide/coc.nvim', {'branch': 'release'}
-
 call plug#end()
 
 " =========================================================================== "
