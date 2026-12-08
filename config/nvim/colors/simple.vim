@@ -73,7 +73,7 @@ hi Underlined                       		 cterm=underline
 
 hi VertSplit       ctermfg=15  ctermbg=0     cterm=bold
 hi VisualNOS                   ctermbg=0
-hi Visual                      ctermbg=0     cterm=reverse
+hi Visual          ctermfg=0  ctermbg=15
 hi WarningMsg      ctermfg=15  ctermbg=0     cterm=bold
 hi WildMenu        ctermfg=14  ctermbg=10
 

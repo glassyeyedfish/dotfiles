@@ -1,1 +1,3 @@
 config/nvim/plugged/
+config/nvim/undodir/
+config/nvim/autoload/plug.vim.old
