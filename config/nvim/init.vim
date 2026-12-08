@@ -15,6 +15,7 @@ set autoread
 set hidden
 set updatetime=300
 set guicursor=i:block
+set notermguicolors
 
 set laststatus=2
 set noshowmode
@@ -62,6 +63,7 @@ Plug 'uiiaoo/java-syntax.vim'
 
 Plug 'scrooloose/nerdtree'
 Plug 'mbbill/undotree'
+Plug 'junegunn/fzf', { 'do': { -> fzf#install() } }
 Plug 'junegunn/fzf.vim'
 
 Plug 'tpope/vim-commentary'
